@@ -1,6 +1,6 @@
 # ダストバスターズ
 
-<img width="1376" height="768" alt="DustBusters_TitleLogo" src="https://github.com/user-attachments/assets/50afa9ee-f6bb-4f7d-8182-7fd1ee839178" />
+<img width="1376" height="768" alt="DustBusters_TitleLogo" src="https://github.com/user-attachments/assets/ff07f280-db79-44eb-91e7-d917e07223c2" />
 
 ## 制作時期とゲーム概要
 2026/11/07,08 に開催されたカプコン様のインターン「CAPCOM Hackathon 2026」で制作した「2Dほこり掃いアクション」です。
