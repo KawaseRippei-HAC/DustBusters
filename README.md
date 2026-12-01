@@ -7,6 +7,7 @@
 マウスでほうきを操作し、ステージ（台）の上を動き回るほこり（敵）をすべて枠外へ掃き落とすことでステージクリアとなり、制限時間内にどれだけ多くのステージをクリアできるかを競う1人用スコアアタックアクションゲームです。
 
 ただほうきで掃くだけではなく、掃き出されないように抵抗して動き回るほこりや、周囲のほこりを一斉に吹き飛ばす爆弾ギミックが登場します。「ほうきでほこりをまとめて一気に掃き出す」「爆弾の近くへほこりを集めて連鎖的に吹き飛ばす」といったシンプルな操作の中に、効率よく一掃する戦略性と、ステージクリア時の演出による高い爽快感（スッキリ感）を組み込みました。
+(ここにプレイ動画URLを追加)
 
 ## 📝テーマとゲームコンセプトと個人目標
 - **テーマ**
@@ -25,7 +26,7 @@
 | **対応端末** | Windows |
 | **画面** | FHD（1920x1080） |
 | **開発環境** | Unity 6000.3.26f1 / C# |
-| **主な技術** | Input System、Physics 2D（Rigidbody2D）、ParticleSystem、TextMeshPro、Shader（MaterialPropertyBlockによる演出制御）、ScriptableObject(Enemy増産) |
+| **主な技術** | Input System、ParticleSystem、Shader（MaterialPropertyBlockによる演出制御）、ScriptableObject(Enemy増産) |
 | **開発体制** | 4人チーム（プログラマー4人） |
 | **自身の役割** | リーダー・PG（プレイヤー、プロジェクト管理、Git管理） |
 
@@ -42,17 +43,17 @@
       <img width="216" height="466" alt="Title" src="https://github.com/user-attachments/assets/a2b455e9-b361-4593-a07d-e412f39a5e75" />
     </td>
     <td align="center">
-      <b>通常時</b><br>
+      <b>プレイ画面</b><br>
       <img width="216" height="466" alt="PlayScreen" src="https://github.com/user-attachments/assets/440fac93-4c1f-4aa1-8e23-0bb98e2cf451" />
     </td>
   </tr>
   <tr>
     <td align="center">
-      <b>スイートスポット時</b><br>
+      <b>ステージクリア時</b><br>
       <img width="216" height="466" alt="SweetSpot" src="https://github.com/user-attachments/assets/53cf73ab-45fb-4c9b-833d-6877b1944aeb" />
     </td>
     <td align="center">
-      <b>クリア時リザルト</b><br>
+      <b>リザルト画面</b><br>
       <img width="216" height="466" alt="Result_Clear" src="https://github.com/user-attachments/assets/fa67d52a-3304-4bbe-9ac5-e5e5f77a1806" />
     </td>
   </tr>
@@ -62,7 +63,7 @@
 プレイヤー（ほうき）の基本操作・物理挙動の実装および、移動軌跡のパーティクルエフェクトの作成を担当しました。
 
 - **`Scripts/Player/PlayerController.cs`**<br>
-  Input Systemを用いてマウスのスクリーン座標をワールド座標へ変換し、ほうきの位置追従と移動方向への滑らかな回転補間（`Quaternion.Slerp`）を制御するスクリプトです。左クリック（掃くアクション）中のマウス移動速度を算出し、その速度に応じたノックバック力（`Rigidbody2D.AddForce` / `ForceMode2D.Impulse`）を敵へ与える処理や、移動速度とクリック状態に連動した移動軌跡エフェクト（`ParticleSystem`）の発生量・サイズ制御、スプライトの切り替えを実装しています。
+  Input Systemを用いてマウスのスクリーン座標をワールド座標へ変換し、ほうきの位置追従と移動方向への滑らかな回転補間（`Quaternion.Slerp`）を制御するスクリプトです。左クリック（掃き状態）中のマウス移動速度を算出し、その速度に応じたノックバック力（`Rigidbody2D.AddForce` / `ForceMode2D.Impulse`）を敵へ与える処理や、移動速度とクリック状態に連動した移動軌跡エフェクト（`ParticleSystem`）の発生量・サイズ制御、スプライトの切り替えを実装しています。
 
 ## 📋担当箇所 (プロジェクト管理)
 （ここにプロジェクト管理やGit管理での担当内容を記入してください）
