@@ -61,6 +61,8 @@
 ## 💻担当箇所 (ソースコード)
 プレイヤー（ほうき）の操作処理・敵へのノックバック処理（物理挙動）および、移動軌跡のパーティクルエフェクト作成を担当しました。
 
+[Scripts/Player](https://github.com/KawaseRippei-HAC/DustBusters/tree/main/Scripts/Player)
+
 - **`Scripts/Player/PlayerController.cs`**
   - **ほうきの移動・回転制御**<br>
   Input Systemでマウスのスクリーン座標をワールド座標へ変換してほうきを追従させ、移動方向に合わせて滑らかに回転（`Quaternion.Slerp`）させています。
