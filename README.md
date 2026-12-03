@@ -30,7 +30,7 @@
 | **自身の役割** | リーダー・PG（プレイヤー、プロジェクト管理、Git管理） |
 
 ## 📷プレイ画面
-**動画リンク:** [プレイ動画(Google Drive)](※ここにURLを貼ってください)
+**動画リンク:** [プレイ動画(Google Drive)]([(https://drive.google.com/drive/u/3/folders/1MKWpVGpQweh_Px0P_m4JbOMFN4gU74n_))
 
 - ステージ上のほこりをすべて枠外へ掃き落とすとステージクリア
 - 制限時間内に連続でステージをクリアし、ハイスコアを目指す
