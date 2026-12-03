@@ -43,17 +43,17 @@
     </td>
     <td align="center">
       <b>プレイ画面</b><br>
-      <img width="216" height="466" alt="PlayScreen" src="https://github.com/user-attachments/assets/440fac93-4c1f-4aa1-8e23-0bb98e2cf451" />
+      <img width="1920" height="1080" alt="001_play" src="https://github.com/user-attachments/assets/e1cd6c33-fb92-46f6-99c5-daca7c3d34a6" />
     </td>
   </tr>
   <tr>
     <td align="center">
       <b>ステージクリア時</b><br>
-      <img width="216" height="466" alt="StageClear" src="https://github.com/user-attachments/assets/53cf73ab-45fb-4c9b-833d-6877b1944aeb" />
+      <img width="1920" height="1080" alt="002_stageclear" src="https://github.com/user-attachments/assets/fd95f0f8-294e-4f6d-a202-84bbb031bf70" />
     </td>
     <td align="center">
       <b>リザルト画面</b><br>
-      <img width="216" height="466" alt="Result" src="https://github.com/user-attachments/assets/fa67d52a-3304-4bbe-9ac5-e5e5f77a1806" />
+      <img width="1920" height="1080" alt="003_result" src="https://github.com/user-attachments/assets/12da396a-0102-421d-88ec-a694f340f7bc" />
     </td>
   </tr>
 </table>
