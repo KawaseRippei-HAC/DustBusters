@@ -39,7 +39,7 @@
   <tr>
     <td align="center">
       <b>タイトル画面</b><br>
-      <img width="216" height="466" alt="Title" src="https://github.com/user-attachments/assets/a2b455e9-b361-4593-a07d-e412f39a5e75" />
+      <img width="1666" height="925" alt="000_title" src="https://github.com/user-attachments/assets/3f703420-3ee9-42ae-9ec7-b2c7e1807216" />
     </td>
     <td align="center">
       <b>プレイ画面</b><br>
