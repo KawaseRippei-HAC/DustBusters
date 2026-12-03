@@ -19,7 +19,7 @@
 ## 🎮ゲーム概要
 
 | 項目 | 内容 |
-| :---- | :--- |
+| :--- | :--- |
 | **ジャンル** | 2D爽快ほこり掃除アクション |
 | **プレイ人数** | 1人 |
 | **対応端末** | Windows |
@@ -30,7 +30,7 @@
 | **自身の役割** | リーダー・PG（プレイヤー、プロジェクト管理、Git管理） |
 
 ## 📷プレイ画面
-**動画リンク:** [プレイ動画(Google Drive)]([https://x.gd/BWg2x](https://drive.google.com/drive/u/3/folders/1MKWpVGpQweh_Px0P_m4JbOMFN4gU74n_))
+**動画リンク:** [プレイ動画(Google Drive)](https://drive.google.com/drive/u/3/folders/1MKWpVGpQweh_Px0P_m4JbOMFN4gU74n_)
 
 - ステージ上のほこりをすべて枠外へ掃き落とすとステージクリア
 - 制限時間内に連続でステージをクリアし、ハイスコアを目指す
